@@ -4,7 +4,7 @@ Analiza prodaje in trgov na bazi Northwind z uporabo SQL, Pythona, Excela in Pow
 
 ## Podatki
 
-Vzorčna baza Northwind (SQLite): naročila z datumom, stranko, državo, zaposlenim, dobaviteljem, kategorijo, izdelkom, dostavljavcem, ceno, količino, popustom in prihodkom. Pri analizi prihodkov leti 2012 in 2023 nista vključeni, ker sta nepopolni.
+Uporabil sem bazo Northwind, ki je prosto dostopna na spletu in je namenjena učenju analitike. Naročila v njej so generirana, zato ugotovitve ne opisujejo resničnega podjetja. Podatki vsebujejo naročila z datumom, stranko, državo, zaposlenim, dobaviteljem, kategorijo, izdelkom, dostavljavcem, ceno, količino, popustom in prihodkom. Pri analizi prihodkov leti 2012 in 2023 nista vključeni, ker sta nepopolni.
 
 ## Orodja
 
