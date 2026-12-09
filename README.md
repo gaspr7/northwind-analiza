@@ -20,7 +20,6 @@ Uporabil sem bazo Northwind, ki je prosto dostopna na spletu in je namenjena uč
 - ZDA, Nemčija, Francija in Brazilija prinesejo skoraj polovico prihodka.
 - Najmočnejša kategorija je Beverages (20,57 %), najšibkejša Grains/Cereals (6,36 %).
 - Deset največjih strank prinese 13,55 % prihodka.
-- Z zamudo je bilo odpremljenih 22 % naročil, pri roku do 7 dni pa 62 %.
 
 ## Dashboard
 
